@@ -1,0 +1,24 @@
+node_modules/
+/dist/
+
+# Private runtime configuration (keep the public template).
+/.env
+/.env.*
+!/.env.example
+*.local.*
+/.catpaw/
+/.claude/
+
+# Reading data, SQLite databases and exported backups.
+/data/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.journal
+/backups/
+/exported-backups/
+
+.DS_Store
